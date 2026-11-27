@@ -1,0 +1,1442 @@
+[
+{
+"brand_id": "A017",
+"brand_name": "Bramble Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-27T08:00:00+05:30"
+},
+{
+"brand_id": "A094",
+"brand_name": "Indigo Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-14T08:00:00+05:30"
+},
+{
+"brand_id": "A166",
+"brand_name": "Pebble Works",
+"industry": "Education",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-02-21T08:00:00+05:30"
+},
+{
+"brand_id": "A136",
+"brand_name": "Meadow Works",
+"industry": "Education",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-08T08:00:00+05:30"
+},
+{
+"brand_id": "A031",
+"brand_name": "Cedar Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-23T08:00:00+05:30"
+},
+{
+"brand_id": "A073",
+"brand_name": "Glow Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-17T08:00:00+05:30"
+},
+{
+"brand_id": "A120",
+"brand_name": "Lumen Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-30T08:00:00+05:30"
+},
+{
+"brand_id": "A093",
+"brand_name": "Indigo Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-07T08:00:00+05:30"
+},
+{
+"brand_id": "A155",
+"brand_name": "Olive Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-19T08:00:00+05:30"
+},
+{
+"brand_id": "A088",
+"brand_name": "Indigo Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-31T08:00:00+05:30"
+},
+{
+"brand_id": "A060",
+"brand_name": "Fable Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-01T08:00:00+05:30"
+},
+{
+"brand_id": "A138",
+"brand_name": "Nimble Studio",
+"industry": "Media",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-22T08:00:00+05:30"
+},
+{
+"brand_id": "A079",
+"brand_name": "Hearth Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-12T08:00:00+05:30"
+},
+{
+"brand_id": "A002",
+"brand_name": "Juniper Foods",
+"industry": "Food and beverage",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-15T08:00:00+05:30"
+},
+{
+"brand_id": "A144",
+"brand_name": "Nimble Wellness",
+"industry": "Mobility",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-17T08:00:00+05:30"
+},
+{
+"brand_id": "A051",
+"brand_name": "Evergreen Learning",
+"industry": "Education",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-13T08:00:00+05:30"
+},
+{
+"brand_id": "A071",
+"brand_name": "Glow Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-03T08:00:00+05:30"
+},
+{
+"brand_id": "A033",
+"brand_name": "Cedar Collective",
+"industry": "Media",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-21T08:00:00+05:30"
+},
+{
+"brand_id": "A105",
+"brand_name": "Juniper Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-16T08:00:00+05:30"
+},
+{
+"brand_id": "A021",
+"brand_name": "Bramble Learning",
+"industry": "Education",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-11T08:00:00+05:30"
+},
+{
+"brand_id": "A067",
+"brand_name": "Glow Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-03T08:00:00+05:30"
+},
+{
+"brand_id": "A054",
+"brand_name": "Evergreen Wellness",
+"industry": "Mobility",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-18T08:00:00+05:30"
+},
+{
+"brand_id": "A046",
+"brand_name": "Daybreak Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-06T08:00:00+05:30"
+},
+{
+"brand_id": "A074",
+"brand_name": "Glow Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-24T08:00:00+05:30"
+},
+{
+"brand_id": "A025",
+"brand_name": "Bramble Threads",
+"industry": "Food and beverage",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-02-09T08:00:00+05:30"
+},
+{
+"brand_id": "A180",
+"brand_name": "Willow Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-16T08:00:00+05:30"
+},
+{
+"brand_id": "A137",
+"brand_name": "Nimble Pantry",
+"industry": "Consumer products",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-15T08:00:00+05:30"
+},
+{
+"brand_id": "A122",
+"brand_name": "Lumen Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-13T08:00:00+05:30"
+},
+{
+"brand_id": "A008",
+"brand_name": "Aster Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-31T08:00:00+05:30"
+},
+{
+"brand_id": "A030",
+"brand_name": "Cedar Active",
+"industry": "Food and beverage",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-16T08:00:00+05:30"
+},
+{
+"brand_id": "A126",
+"brand_name": "Lumen Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-13T08:00:00+05:30"
+},
+{
+"brand_id": "A009",
+"brand_name": "Aster Devices",
+"industry": "Mobility",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-03T08:00:00+05:30"
+},
+{
+"brand_id": "A016",
+"brand_name": "Aster Works",
+"industry": "Education",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-02-21T08:00:00+05:30"
+},
+{
+"brand_id": "A143",
+"brand_name": "Nimble Collective",
+"industry": "Media",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-10T08:00:00+05:30"
+},
+{
+"brand_id": "A175",
+"brand_name": "Ripple Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-09T08:00:00+05:30"
+},
+{
+"brand_id": "A169",
+"brand_name": "Ripple Devices",
+"industry": "Mobility",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-03-14T08:00:00+05:30"
+},
+{
+"brand_id": "A082",
+"brand_name": "Hearth Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-05T08:00:00+05:30"
+},
+{
+"brand_id": "A114",
+"brand_name": "Kindred Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-04T08:00:00+05:30"
+},
+{
+"brand_id": "A011",
+"brand_name": "Aster Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-17T08:00:00+05:30"
+},
+{
+"brand_id": "A125",
+"brand_name": "Lumen Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-06T08:00:00+05:30"
+},
+{
+"brand_id": "A161",
+"brand_name": "Pebble Learning",
+"industry": "Education",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-17T08:00:00+05:30"
+},
+{
+"brand_id": "A039",
+"brand_name": "Daybreak Devices",
+"industry": "Mobility",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-18T08:00:00+05:30"
+},
+{
+"brand_id": "A036",
+"brand_name": "Cedar Works",
+"industry": "Education",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-28T08:00:00+05:30"
+},
+{
+"brand_id": "A149",
+"brand_name": "Olive Devices",
+"industry": "Mobility",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-24T08:00:00+05:30"
+},
+{
+"brand_id": "A085",
+"brand_name": "Hearth Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-26T08:00:00+05:30"
+},
+{
+"brand_id": "A139",
+"brand_name": "Nimble Devices",
+"industry": "Mobility",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-29T08:00:00+05:30"
+},
+{
+"brand_id": "A160",
+"brand_name": "Pebble Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-26T08:00:00+05:30"
+},
+{
+"brand_id": "A121",
+"brand_name": "Lumen Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-06T08:00:00+05:30"
+},
+{
+"brand_id": "A111",
+"brand_name": "Kindred Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-11T08:00:00+05:30"
+},
+{
+"brand_id": "A077",
+"brand_name": "Hearth Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-29T08:00:00+05:30"
+},
+{
+"brand_id": "A047",
+"brand_name": "Evergreen Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-13T08:00:00+05:30"
+},
+{
+"brand_id": "A018",
+"brand_name": "Bramble Studio",
+"industry": "Media",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-02T08:00:00+05:30"
+},
+{
+"brand_id": "A098",
+"brand_name": "Juniper Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-26T08:00:00+05:30"
+},
+{
+"brand_id": "A042",
+"brand_name": "Daybreak Living",
+"industry": "Consumer products",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-11T08:00:00+05:30"
+},
+{
+"brand_id": "A089",
+"brand_name": "Indigo Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-07T08:00:00+05:30"
+},
+{
+"brand_id": "A057",
+"brand_name": "Fable Pantry",
+"industry": "Consumer products",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-08T08:00:00+05:30"
+},
+{
+"brand_id": "A027",
+"brand_name": "Cedar Pantry",
+"industry": "Consumer products",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-23T08:00:00+05:30"
+},
+{
+"brand_id": "A090",
+"brand_name": "Indigo Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-14T08:00:00+05:30"
+},
+{
+"brand_id": "A015",
+"brand_name": "Aster Threads",
+"industry": "Food and beverage",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-14T08:00:00+05:30"
+},
+{
+"brand_id": "A078",
+"brand_name": "Hearth Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-05T08:00:00+05:30"
+},
+{
+"brand_id": "A083",
+"brand_name": "Hearth Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-12T08:00:00+05:30"
+},
+{
+"brand_id": "A131",
+"brand_name": "Meadow Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-01T08:00:00+05:30"
+},
+{
+"brand_id": "A040",
+"brand_name": "Daybreak Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-25T08:00:00+05:30"
+},
+{
+"brand_id": "A168",
+"brand_name": "Ripple Studio",
+"industry": "Media",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-03-07T08:00:00+05:30"
+},
+{
+"brand_id": "A001",
+"brand_name": "Beardo",
+"industry": "Personal care",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-03T08:00:00+05:30"
+},
+{
+"brand_id": "A048",
+"brand_name": "Evergreen Studio",
+"industry": "Media",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-20T08:00:00+05:30"
+},
+{
+"brand_id": "A003",
+"brand_name": "Mosaic Mobility",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-15T08:00:00+05:30"
+},
+{
+"brand_id": "A110",
+"brand_name": "Kindred Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-04T08:00:00+05:30"
+},
+{
+"brand_id": "A101",
+"brand_name": "Juniper Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-16T08:00:00+05:30"
+},
+{
+"brand_id": "A081",
+"brand_name": "Hearth Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-26T08:00:00+05:30"
+},
+{
+"brand_id": "A038",
+"brand_name": "Daybreak Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-11T08:00:00+05:30"
+},
+{
+"brand_id": "A119",
+"brand_name": "Lumen Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-23T08:00:00+05:30"
+},
+{
+"brand_id": "A146",
+"brand_name": "Nimble Works",
+"industry": "Education",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-03T08:00:00+05:30"
+},
+{
+"brand_id": "A075",
+"brand_name": "Glow Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-15T08:00:00+05:30"
+},
+{
+"brand_id": "A069",
+"brand_name": "Glow Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-17T08:00:00+05:30"
+},
+{
+"brand_id": "A106",
+"brand_name": "Juniper Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-23T08:00:00+05:30"
+},
+{
+"brand_id": "A170",
+"brand_name": "Ripple Active",
+"industry": "Food and beverage",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-03-21T08:00:00+05:30"
+},
+{
+"brand_id": "A014",
+"brand_name": "Aster Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-07T08:00:00+05:30"
+},
+{
+"brand_id": "A055",
+"brand_name": "Evergreen Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-25T08:00:00+05:30"
+},
+{
+"brand_id": "A056",
+"brand_name": "Evergreen Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-01T08:00:00+05:30"
+},
+{
+"brand_id": "A044",
+"brand_name": "Daybreak Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-23T08:00:00+05:30"
+},
+{
+"brand_id": "A034",
+"brand_name": "Cedar Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-19T08:00:00+05:30"
+},
+{
+"brand_id": "A134",
+"brand_name": "Meadow Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-22T08:00:00+05:30"
+},
+{
+"brand_id": "A026",
+"brand_name": "Bramble Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-16T08:00:00+05:30"
+},
+{
+"brand_id": "A028",
+"brand_name": "Cedar Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-02T08:00:00+05:30"
+},
+{
+"brand_id": "A142",
+"brand_name": "Nimble Living",
+"industry": "Consumer products",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-03T08:00:00+05:30"
+},
+{
+"brand_id": "A124",
+"brand_name": "Lumen Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-27T08:00:00+05:30"
+},
+{
+"brand_id": "A097",
+"brand_name": "Juniper Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-19T08:00:00+05:30"
+},
+{
+"brand_id": "A004",
+"brand_name": "Harbor Beverages",
+"industry": "Food and beverage",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-15T08:00:00+05:30"
+},
+{
+"brand_id": "A102",
+"brand_name": "Juniper Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-23T08:00:00+05:30"
+},
+{
+"brand_id": "A177",
+"brand_name": "Willow Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-23T08:00:00+05:30"
+},
+{
+"brand_id": "A148",
+"brand_name": "Olive Studio",
+"industry": "Media",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-17T08:00:00+05:30"
+},
+{
+"brand_id": "A165",
+"brand_name": "Pebble Threads",
+"industry": "Food and beverage",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-02-14T08:00:00+05:30"
+},
+{
+"brand_id": "A064",
+"brand_name": "Fable Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-29T08:00:00+05:30"
+},
+{
+"brand_id": "A084",
+"brand_name": "Hearth Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-19T08:00:00+05:30"
+},
+{
+"brand_id": "A152",
+"brand_name": "Olive Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-29T08:00:00+05:30"
+},
+{
+"brand_id": "A019",
+"brand_name": "Bramble Devices",
+"industry": "Mobility",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-03-05T08:00:00+05:30"
+},
+{
+"brand_id": "A045",
+"brand_name": "Daybreak Threads",
+"industry": "Food and beverage",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-30T08:00:00+05:30"
+},
+{
+"brand_id": "A109",
+"brand_name": "Kindred Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-28T08:00:00+05:30"
+},
+{
+"brand_id": "A162",
+"brand_name": "Pebble Living",
+"industry": "Consumer products",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-24T08:00:00+05:30"
+},
+{
+"brand_id": "A087",
+"brand_name": "Indigo Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-24T08:00:00+05:30"
+},
+{
+"brand_id": "A020",
+"brand_name": "Bramble Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-08T08:00:00+05:30"
+},
+{
+"brand_id": "A117",
+"brand_name": "Lumen Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-25T08:00:00+05:30"
+},
+{
+"brand_id": "A013",
+"brand_name": "Aster Collective",
+"industry": "Media",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-31T08:00:00+05:30"
+},
+{
+"brand_id": "A024",
+"brand_name": "Bramble Wellness",
+"industry": "Mobility",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-02T08:00:00+05:30"
+},
+{
+"brand_id": "A100",
+"brand_name": "Juniper Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-09T08:00:00+05:30"
+},
+{
+"brand_id": "A163",
+"brand_name": "Pebble Collective",
+"industry": "Media",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-31T08:00:00+05:30"
+},
+{
+"brand_id": "A132",
+"brand_name": "Meadow Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-08T08:00:00+05:30"
+},
+{
+"brand_id": "A086",
+"brand_name": "Hearth Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-17T08:00:00+05:30"
+},
+{
+"brand_id": "A065",
+"brand_name": "Fable Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-20T08:00:00+05:30"
+},
+{
+"brand_id": "A053",
+"brand_name": "Evergreen Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-25T08:00:00+05:30"
+},
+{
+"brand_id": "A140",
+"brand_name": "Nimble Active",
+"industry": "Food and beverage",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-20T08:00:00+05:30"
+},
+{
+"brand_id": "A061",
+"brand_name": "Fable Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-08T08:00:00+05:30"
+},
+{
+"brand_id": "A178",
+"brand_name": "Willow Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-02T08:00:00+05:30"
+},
+{
+"brand_id": "A176",
+"brand_name": "Ripple Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-16T08:00:00+05:30"
+},
+{
+"brand_id": "A151",
+"brand_name": "Olive Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-22T08:00:00+05:30"
+},
+{
+"brand_id": "A005",
+"brand_name": "Cobalt Learning",
+"industry": "Education",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-15T08:00:00+05:30"
+},
+{
+"brand_id": "A076",
+"brand_name": "Glow Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-22T08:00:00+05:30"
+},
+{
+"brand_id": "A062",
+"brand_name": "Fable Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-15T08:00:00+05:30"
+},
+{
+"brand_id": "A104",
+"brand_name": "Juniper Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-09T08:00:00+05:30"
+},
+{
+"brand_id": "A172",
+"brand_name": "Ripple Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-19T08:00:00+05:30"
+},
+{
+"brand_id": "A147",
+"brand_name": "Olive Pantry",
+"industry": "Consumer products",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-03-10T08:00:00+05:30"
+},
+{
+"brand_id": "A043",
+"brand_name": "Daybreak Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-16T08:00:00+05:30"
+},
+{
+"brand_id": "A159",
+"brand_name": "Pebble Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-19T08:00:00+05:30"
+},
+{
+"brand_id": "A171",
+"brand_name": "Ripple Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-28T08:00:00+05:30"
+},
+{
+"brand_id": "A173",
+"brand_name": "Ripple Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-26T08:00:00+05:30"
+},
+{
+"brand_id": "A129",
+"brand_name": "Meadow Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-18T08:00:00+05:30"
+},
+{
+"brand_id": "A070",
+"brand_name": "Glow Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-24T08:00:00+05:30"
+},
+{
+"brand_id": "A107",
+"brand_name": "Kindred Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-30T08:00:00+05:30"
+},
+{
+"brand_id": "A112",
+"brand_name": "Kindred Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-18T08:00:00+05:30"
+},
+{
+"brand_id": "A049",
+"brand_name": "Evergreen Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-27T08:00:00+05:30"
+},
+{
+"brand_id": "A164",
+"brand_name": "Pebble Wellness",
+"industry": "Mobility",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-02-07T08:00:00+05:30"
+},
+{
+"brand_id": "A066",
+"brand_name": "Fable Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-27T08:00:00+05:30"
+},
+{
+"brand_id": "A006",
+"brand_name": "Maple Devices",
+"industry": "Consumer products",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-15T08:00:00+05:30"
+},
+{
+"brand_id": "A118",
+"brand_name": "Lumen Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-16T08:00:00+05:30"
+},
+{
+"brand_id": "A150",
+"brand_name": "Olive Active",
+"industry": "Food and beverage",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-15T08:00:00+05:30"
+},
+{
+"brand_id": "A133",
+"brand_name": "Meadow Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-15T08:00:00+05:30"
+},
+{
+"brand_id": "A141",
+"brand_name": "Nimble Learning",
+"industry": "Education",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-27T08:00:00+05:30"
+},
+{
+"brand_id": "A103",
+"brand_name": "Juniper Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-02T08:00:00+05:30"
+},
+{
+"brand_id": "A096",
+"brand_name": "Indigo Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-28T08:00:00+05:30"
+},
+{
+"brand_id": "A174",
+"brand_name": "Ripple Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-02T08:00:00+05:30"
+},
+{
+"brand_id": "A029",
+"brand_name": "Cedar Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-09T08:00:00+05:30"
+},
+{
+"brand_id": "A059",
+"brand_name": "Fable Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-22T08:00:00+05:30"
+},
+{
+"brand_id": "A153",
+"brand_name": "Olive Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-05T08:00:00+05:30"
+},
+{
+"brand_id": "A050",
+"brand_name": "Evergreen Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-06T08:00:00+05:30"
+},
+{
+"brand_id": "A063",
+"brand_name": "Fable Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-22T08:00:00+05:30"
+},
+{
+"brand_id": "A158",
+"brand_name": "Pebble Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-12T08:00:00+05:30"
+},
+{
+"brand_id": "A058",
+"brand_name": "Fable Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-15T08:00:00+05:30"
+},
+{
+"brand_id": "A032",
+"brand_name": "Cedar Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-02T08:00:00+05:30"
+},
+{
+"brand_id": "A127",
+"brand_name": "Meadow Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-20T08:00:00+05:30"
+},
+{
+"brand_id": "A095",
+"brand_name": "Indigo Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-21T08:00:00+05:30"
+},
+{
+"brand_id": "A052",
+"brand_name": "Evergreen Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-19T08:00:00+05:30"
+},
+{
+"brand_id": "A091",
+"brand_name": "Indigo Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-21T08:00:00+05:30"
+},
+{
+"brand_id": "A115",
+"brand_name": "Kindred Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-11T08:00:00+05:30"
+},
+{
+"brand_id": "A130",
+"brand_name": "Meadow Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-25T08:00:00+05:30"
+},
+{
+"brand_id": "A157",
+"brand_name": "Pebble Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-05T08:00:00+05:30"
+},
+{
+"brand_id": "A128",
+"brand_name": "Meadow Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-27T08:00:00+05:30"
+},
+{
+"brand_id": "A010",
+"brand_name": "Aster Active",
+"industry": "Food and beverage",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-02-06T08:00:00+05:30"
+},
+{
+"brand_id": "A080",
+"brand_name": "Hearth Active",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-19T08:00:00+05:30"
+},
+{
+"brand_id": "A023",
+"brand_name": "Bramble Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-26T08:00:00+05:30"
+},
+{
+"brand_id": "A123",
+"brand_name": "Lumen Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-20T08:00:00+05:30"
+},
+{
+"brand_id": "A041",
+"brand_name": "Daybreak Learning",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-04T08:00:00+05:30"
+},
+{
+"brand_id": "A012",
+"brand_name": "Aster Living",
+"industry": "Consumer products",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-01-24T08:00:00+05:30"
+},
+{
+"brand_id": "A022",
+"brand_name": "Bramble Living",
+"industry": "Consumer products",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-19T08:00:00+05:30"
+},
+{
+"brand_id": "A156",
+"brand_name": "Olive Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-26T08:00:00+05:30"
+},
+{
+"brand_id": "A113",
+"brand_name": "Kindred Collective",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-25T08:00:00+05:30"
+},
+{
+"brand_id": "A108",
+"brand_name": "Kindred Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-21T08:00:00+05:30"
+},
+{
+"brand_id": "A035",
+"brand_name": "Cedar Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-01-21T08:00:00+05:30"
+},
+{
+"brand_id": "A116",
+"brand_name": "Kindred Works",
+"industry": "Education",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-18T08:00:00+05:30"
+},
+{
+"brand_id": "A092",
+"brand_name": "Indigo Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-28T08:00:00+05:30"
+},
+{
+"brand_id": "A099",
+"brand_name": "Juniper Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-02T08:00:00+05:30"
+},
+{
+"brand_id": "A135",
+"brand_name": "Meadow Threads",
+"industry": "Food and beverage",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-01T08:00:00+05:30"
+},
+{
+"brand_id": "A072",
+"brand_name": "Glow Living",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-10T08:00:00+05:30"
+},
+{
+"brand_id": "A007",
+"brand_name": "Aster Pantry",
+"industry": "Consumer products",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-01-28T08:00:00+05:30"
+},
+{
+"brand_id": "A068",
+"brand_name": "Glow Studio",
+"industry": "Media",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-10T08:00:00+05:30"
+},
+{
+"brand_id": "A145",
+"brand_name": "Nimble Threads",
+"industry": "Food and beverage",
+"owner_id": "T01",
+"owner_name": "Riya Kapoor",
+"created_at": "2025-02-24T08:00:00+05:30"
+},
+{
+"brand_id": "A179",
+"brand_name": "Willow Devices",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-03-09T08:00:00+05:30"
+},
+{
+"brand_id": "A154",
+"brand_name": "Olive Wellness",
+"industry": "Mobility",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-12T08:00:00+05:30"
+},
+{
+"brand_id": "A037",
+"brand_name": "Daybreak Pantry",
+"industry": "Consumer products",
+"owner_id": "T02",
+"owner_name": "Kabir Shah",
+"created_at": "2025-02-04T08:00:00+05:30"
+},
+{
+"brand_id": "A167",
+"brand_name": "Ripple Pantry",
+"industry": "Consumer products",
+"owner_id": "T05",
+"owner_name": "Nisha Rao",
+"created_at": "2025-02-28T08:00:00+05:30"
+}
+]

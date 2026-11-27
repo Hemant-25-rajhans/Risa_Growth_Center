@@ -1,0 +1,29 @@
+[
+{
+"effective_at": "2025-01-15T09:00:00+05:30",
+"qualified_brands_goal": 40,
+"confirmed_partnerships_goal": 20,
+"cash_collected_goal_inr": null,
+"signed_value_goal_inr": null,
+"target_version": "Sponsor launch plan",
+"source": "source_data"
+},
+{
+"effective_at": "2025-03-15T09:00:00+05:30",
+"qualified_brands_goal": 55,
+"confirmed_partnerships_goal": 28,
+"cash_collected_goal_inr": null,
+"signed_value_goal_inr": null,
+"target_version": "Sponsor revised plan",
+"source": "source_data"
+},
+{
+"effective_at": "2025-03-15T09:00:01+05:30",
+"qualified_brands_goal": 55,
+"confirmed_partnerships_goal": 28,
+"cash_collected_goal_inr": 1750000,
+"signed_value_goal_inr": 2600000,
+"target_version": "Cash collection plan (assumption)",
+"source": "assumption"
+}
+]
