@@ -3,8 +3,8 @@
 # and from the Shaastra experience where the dataset is silent. Every input is labelled.
 segs = [
  # name, prospects(base,stretch), p_meet, p_proposal|meet, p_sign|proposal(base,stretch), avg_deal(base,stretch), cash_share, prefest_share(base,stretch), source note
- ("Renewals: last year's partners", (24, 24), 0.90, 0.85, (0.70, 0.80), (100000, 115000), 0.85, (0.80, 0.90), "pool = 24 confirmed partners in data; Shaastra Phase 0 renewals; deal +15% upsell in stretch; in-kind share 15%"),
- ("Warm intros (alumni / faculty / partners)", (30, 45), 0.80, 0.75, (0.70, 0.80), (98000, 105000), 0.90, (0.80, 0.90), "data: 8 touched -> 8 meetings -> 9 opps -> 8 won (89%); haircut for small n"),
+ ("Renewals: last year's partners", (24, 24), 1.00, 1.00, (0.65, 0.75), (100000, 115000), 0.85, (0.80, 0.90), "pool = 24 confirmed partners in data; overall renewal rate 65% base / 75% stretch (Shaastra experience); deal +15% upsell in stretch; in-kind share 15%"),
+ ("Warm intros (sponsor referrals + alumni)", (15, 25), 0.80, 0.75, (0.70, 0.80), (98000, 105000), 0.90, (0.80, 0.90), "data: 8 touched -> 8 meetings -> 9 opps -> 8 won (89%); haircut; Shaastra: alumni help is low, no faculty channel"),
  ("Creator & community referrals", (25, 40), 0.79, 0.60, (0.75, 0.85), (87000, 95000), 0.90, (0.80, 0.90), "data: 19 -> 15 meetings (79%) -> 9 opps (60%) -> 9 won"),
  ("Inbound partner form", (20, 35), 0.76, 0.54, (0.80, 0.90), (96000, 100000), 0.85, (0.80, 0.90), "data: 17 -> 13 meetings (76%) -> 7 opps (54%) -> 7 won"),
  ("PSU / bank early track", (10, 15), 0.60, 0.70, (0.35, 0.45), (250000, 300000), 1.00, (0.40, 0.60), "not in data; Shaastra: PSUs/banks sign big but pay late; start April"),

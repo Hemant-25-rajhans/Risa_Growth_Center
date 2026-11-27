@@ -3,6 +3,8 @@
 **Challenge B: Sponsorship Growth.** Goal: maximise sponsorship **cash collected before the fest**.
 Built by Hemant Rajhans (IIT Madras) for the RISA Labs Growth APM assignment.
 
+**Live product:** https://risa-growth-center-tan.vercel.app
+
 The app is the team's operating console for sponsorship. It has five parts:
 - **Measure:** funnel, KPIs vs targets, cash vs signed value.
 - **Diagnose:** campaign signals, bottlenecks, collections aging.
@@ -76,62 +78,65 @@ Every KPI in the UI carries one of these labels. The copilot uses the same label
 
 ## 4. Growth strategy (summary of the 3 slides)
 
+**Two targets, two time frames.** The dashboard's ₹17.5L cash goal is a replay goal for the provided CampusFest 2025 data, at its own 28-partnership target. The slide target (₹26.4L base / ₹53.6L stretch) is for the next edition, run with the bets below.
+
 ### Slide 1 — How high can we aim? (cash collected before the fest, Chennai)
 
-**Why Chennai**
-- The author has worked inside Shaastra at IIT Madras, so the funnel rates and payment behaviour come from first-hand experience.
-- Chennai has a deep corporate sponsor base (automotive, IT/SaaS, BFSI, manufacturing).
-- Many PSU and bank regional offices are local, which matters for the PSU early track.
+**Why Chennai:** the author has spent 5 years inside Shaastra, IIT Madras: coordinator, head, core (Operations & Infrastructure), and now Co-Curricular Affairs Secretary. Funnel and payment behaviour therefore come from first-hand experience. Sponsors close by: auto, IT, BFSI, PSU and bank regional offices.
 
-**Base case and stretch target** (model file: `model/target_model.py`)
+**Model** (`model/target_model.py`; base / stretch):
 
-| Segment | Prospects (base / stretch) | Win basis | Avg deal | Paid before fest |
+| Segment | Prospects | Meet · proposal · win (basis) | Avg deal | Paid pre-fest | Cash pre-fest ₹L |
+|---|---|---|---|---|---|
+| Renewals: last year's 24 partners | 24 / 24 | 65% / 75% renew (Shaastra) | ₹1.00L / ₹1.15L | 80% / 90% | 10.6 / 15.8 |
+| Sponsor referrals + alumni | 15 / 25 | 80 · 75 · 70% (data won 89%, haircut) | ₹0.98L | 80% / 90% | 4.5 / 10.2 |
+| Creator & community referrals | 25 / 40 | 79 · 60 · 75% (data won 100%, haircut) | ₹0.87L | 80% / 90% | 5.6 / 12.4 |
+| Inbound partner form | 20 / 35 | 76 · 54 · 80% (data won 100%, haircut) | ₹0.96L | 80% / 90% | 4.3 / 9.9 |
+| PSU / bank early track | 10 / 15 | 60 · 70 · 35% (Shaastra) | ₹2.5L / ₹3.0L | 40% / 60% | 1.5 / 5.1 |
+| Cold email + LinkedIn (capped test) | 40 / 40 | 13 · 75 · 0% / 8% (data: 0 of 33 won) | ₹0.90L | 80% | 0.0 / 0.2 |
+| **Total** | **134 / 179** | **39 / 62 deals; ₹39.5L / ₹70.3L signed** | in-kind 10–15% | **76% / 86%** | **26.4 / 53.6** |
+
+- **Inputs from the author** (Shaastra): a 65% renewal rate; no faculty channel; low alumni help.
+- **Capacity check:** 82 meetings (base) and 116 (stretch) against 144 available (4 owners × 3 a week × 12 weeks).
+- **Baseline:** the current data, with simulated payments, collects ₹14.2L before the fest (71%).
+
+### Slide 2 — Five ranked bets (ICE = impact × confidence ÷ effort, each scored 1–5)
+
+| # | Bet | Cash pre-fest ₹L (base / stretch) | Budget · people · weeks | ICE |
 |---|---|---|---|---|
-| Renewals: last year's partners | 24 / 24 | 70% / 80% of proposals | ₹1.00L / ₹1.15L | 80% / 90% |
-| Warm intros (alumni / faculty / partners) | 30 / 45 | data 89%, haircut to 70% / 80% | ₹98k / ₹1.05L | 80% / 90% |
-| Creator & community referrals | 25 / 40 | data 100%, haircut to 75% / 85% | ₹87k / ₹95k | 80% / 90% |
-| Inbound partner form | 20 / 35 | data 100%, haircut to 80% / 90% | ₹96k / ₹1.0L | 80% / 90% |
-| PSU / bank early track | 10 / 15 | 35% / 45% (Shaastra experience) | ₹2.5L / ₹3.0L | 40% / 60% |
-| Cold email / LinkedIn (capped test) | 40 / 40 | 0% / 8% (data: 0 of 33) | ₹90k | 80% |
+| 1 | Payment-linked deliverables + MoU cash clause | +2.8 / +10.3 (raises the share paid pre-fest from 71% to 80–90%) | ₹0 · 1 · wk 1 | 12 |
+| 2 | Renew first, clear dues first | 10.6 / 15.8 | ₹10k · 2 · wk 1–4 | 10 |
+| 3 | Referral engine (partners, alumni, creators) | 10.0 / 22.6 | ₹35k · 3 · wk 2–10 | 7.5 |
+| 4 | Inbound partner page | 4.3 / 9.9 | ₹8k · 1 · wk 1–12 | 4.5 |
+| 5 | PSU / bank early track | 1.5 / 5.1 | ₹5k · 1 · PO by wk 8 | 1.3 |
 
-**Result:**
-- **Base:** about 42 deals, ₹42.9L signed, **₹29.0L cash before the fest** (76% of cash value).
-- **Stretch:** about 68 deals, ₹76.6L signed, **₹58.9L cash before the fest** (86%).
+**How the bets add up**
+- **Double down on 1–3.** Bets 2 and 3 carry ₹20.6L of the ₹26.4L base.
+- **Bet 1 is a multiplier, not a segment.** It turns signed deals into cash before the fest. Without it, the same deals give ₹23.6L.
 
-The current data, run with simulated payment behaviour, gives ₹14.2L. Meetings needed (92 base, 130 stretch) fit within the team's capacity of 4 owners × 3 meetings a week × 12 weeks = 144.
+**What we reject**
+- **Cold outreach at scale.** The data shows 0 wins from 33 cold opportunities.
+- **Custom events for title sponsors.** In one year Shaastra ran 7 of these and overloaded its events team.
 
-### Slide 2 — Five ranked bets (impact × confidence ÷ effort)
+**Scoring scales (all assumptions)**
+- **Impact:** ₹10L+ = 5, ₹5–10L = 4, ₹2.5–5L = 3, under ₹2.5L = 2.
+- **Confidence:** 4 when the data and Shaastra experience agree, 3 with one source, 2 for experience only.
+- **Budgets** are assumptions too.
 
-1. **Payment-linked deliverables + an MoU cash clause.**
-   - Logo placement, stalls and custom events go live only once the matching tranche is paid.
-   - A bonus deliverable is offered for paying 100% up front.
-   - Lever: share paid before the fest.
-2. **Renew first, after clearing old dues.**
-   - Phase-0 renewals are re-signed only once past dues are settled.
-   - A weekly review of unpaid balances by age, with a named owner for each.
-   - Lever: collection rate plus renewal win rate.
-3. **Scale warm channels with a referral incentive.**
-   - Alumni, faculty, past sponsors and creators each bring introductions.
-   - This is where all 24 confirmed deals came from.
-   - Lever: prospects × win rate.
-4. **A separate PSU / bank early track.**
-   - Start in April, with a paperwork kit (PAN, GST, vendor forms, PO template) and a payment-trigger date written into the MoU.
-   - Lever: deal size and time to cash.
-5. **Cold outreach: deprioritised.**
-   - A capped test of 40 brands, stopped at the first checkpoint if it gets no meeting-to-proposal progress.
-   - Rejected at scale because the data shows 0 wins from 33 cold opportunities.
+### Slide 3 — How we'll know
 
-### Slide 3 — How we'll know (thresholds live in `lib/config.js`)
+Each bet has its biggest risk, an early signal (weeks 2–4), and scale / change / stop lines.
 
-These rules apply per campaign, as of the selected date:
-- **Don't judge yet:** fewer than 5 opportunities.
-- **Stop or change:** 5 or more opportunities and 0 wins.
-- **Scale:** win rate of 50% or more, with at least 3 wins.
-- **Fix collections:** collection rate below 60%.
-- **Review spend:** more than ₹15,000 per deal.
-- **Escalate:** any tranche overdue by more than 7 days.
+| Bet | Scale when | Change when | Stop when |
+|---|---|---|---|
+| 1 · Cash clause | ≥70% of advances paid on time | 2 of the first 6 sponsors refuse it: offer 50% advance + a bonus deliverable instead | Win rate drops by more than 20 points |
+| 2 · Renewals | ≥60% renewed by week 6 | Under 50%: core team calls the top 10 | — (any tranche >7 days overdue is escalated) |
+| 3 · Referrals | ≥3 intros a week and ≥60% of them meet | Fewer than 1 intro a week | Win rate below 30% after 5 deals |
+| 4 · Inbound | ≥2 qualified forms a week | Under 40% qualified: stricter form | 0 qualified in 3 weeks |
+| 5 · PSU / bank | — | No PO by week 8: move to next year's forecast | No meeting by week 4 |
+| Cold test | — | — | 5+ deals and 0 wins (already true in the data) |
 
-The dashboard computes these signals live, and the copilot explains them and drafts the follow-up actions.
+The campaign thresholds live in `lib/config.js`, so the slides and the dashboard use the same numbers.
 
 ---
 
