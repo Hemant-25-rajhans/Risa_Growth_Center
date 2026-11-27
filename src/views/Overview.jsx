@@ -28,21 +28,23 @@ export default function Overview({ data, setView }) {
         <Card title="Projection: cash before the fest" right={<Tag kind="assumption" />} className="span2">
           <div className="proj">
             <div><span>Collected so far</span><b>{lakh(p.collected_so_far_inr)}</b></div>
-            <div>+<span>Expected from unpaid tranches</span><b>{lakh(p.expected_from_unpaid_tranches_inr)}</b></div>
-            <div>+<span>Expected advances from open pipeline</span><b>{lakh(p.expected_from_open_pipeline_advances_inr)}</b></div>
-            <div className="eq">=<span>Projected by {d('2025-04-12')}</span><b>{lakh(p.projected_cash_before_fest_inr)}</b></div>
-            {k.cash_goal_inr && <div className={p.projected_cash_before_fest_inr >= k.cash_goal_inr ? 'ok' : 'bad'}>{p.projected_cash_before_fest_inr >= k.cash_goal_inr ? 'On track' : `Gap ${lakh(k.cash_goal_inr - p.projected_cash_before_fest_inr)}`} vs goal</div>}
+            <div><i className="op">+</i><span>Expected · unpaid tranches</span><b>{lakh(p.expected_from_unpaid_tranches_inr)}</b></div>
+            <div><i className="op">+</i><span>Expected · new advances</span><b>{lakh(p.expected_from_open_pipeline_advances_inr)}</b></div>
+            <div className="eq"><i className="op">=</i><span>Projected by 12 Apr</span><b>{lakh(p.projected_cash_before_fest_inr)}</b></div>
+            {k.cash_goal_inr && <div><div className={`verdict ${p.projected_cash_before_fest_inr >= k.cash_goal_inr ? 'ok' : 'bad'}`}>{p.projected_cash_before_fest_inr >= k.cash_goal_inr ? 'On track' : `Gap ${lakh(k.cash_goal_inr - p.projected_cash_before_fest_inr)}`}</div><span style={{ marginTop: 6 }}>vs goal {lakh(k.cash_goal_inr)}</span></div>}
           </div>
-          <p className="fine">{p.assumptions}</p>
+          <details className="assume"><summary>Assumptions behind this projection</summary><p className="fine">{p.assumptions}</p></details>
         </Card>
       )}
 
       <Card title="Brand funnel (distinct brands)" right={<span className="muted">{k.days_to_fest > 0 ? `${k.days_to_fest} days to fest` : 'after fest'}</span>}>
         <div className="funnel">
-          {data.funnel.map((s) => (
+          {data.funnel.map((s, i) => (
             <div key={s.step} className="frow">
+              <div className="ix">{String(i + 1).padStart(2, '0')}</div>
               <div className="fl">{s.step}</div>
-              <div className="fb"><i style={{ width: `${(100 * s.brands) / max}%` }} /><span>{s.brands}</span></div>
+              <div className="fn">{s.brands}</div>
+              <div className="fb"><i style={{ width: `${(100 * s.brands) / max}%`, opacity: 1 - i * 0.06 }} /></div>
               <div className="fc">{s.conv_from_prev_pct != null ? `${s.conv_from_prev_pct}%` : ''}</div>
             </div>
           ))}
@@ -53,29 +55,29 @@ export default function Overview({ data, setView }) {
       <Card title="Weekly progress">
         <ResponsiveContainer width="100%" height={260}>
           <ComposedChart data={trend} margin={{ left: -10, right: 10 }}>
-            <CartesianGrid strokeDasharray="3 3" stroke="#eef0f3" />
+            <CartesianGrid stroke="#efefec" vertical={false} />
             <XAxis dataKey="week" tick={{ fontSize: 11 }} />
             <YAxis yAxisId="l" tick={{ fontSize: 11 }} unit="L" />
             <YAxis yAxisId="r" orientation="right" tick={{ fontSize: 11 }} allowDecimals={false} />
             <Tooltip />
             <Legend wrapperStyle={{ fontSize: 12 }} />
-            <Bar yAxisId="r" dataKey="confirmations" name="Confirmations / week" fill="#c7d2fe" />
-            <Line yAxisId="l" dataKey="cum_confirmed_value_l" name="Cumulative confirmed (₹L)" stroke="#4338ca" strokeWidth={2} dot={false} />
-            <Line yAxisId="l" dataKey="cum_cash_l" name="Cumulative cash (₹L, simulated)" stroke="#0f766e" strokeWidth={2} dot={false} />
+            <Bar yAxisId="r" dataKey="confirmations" name="Confirmations / week" fill="#d6e2ff" />
+            <Line yAxisId="l" dataKey="cum_confirmed_value_l" name="Cumulative confirmed (₹L)" stroke="#0055ff" strokeWidth={2} dot={false} />
+            <Line yAxisId="l" dataKey="cum_cash_l" name="Cumulative cash (₹L, simulated)" stroke="#0a0a0a" strokeWidth={2} strokeDasharray="5 4" dot={false} />
           </ComposedChart>
         </ResponsiveContainer>
       </Card>
 
-      <Card title="Campaign signals" right={<button className="link" onClick={() => setView('campaigns')}>Open campaigns →</button>}>
+      <Card className="span2" title="Campaign signals" right={<button className="link" onClick={() => setView('campaigns')}>Open campaigns →</button>}>
         <table className="tbl">
-          <thead><tr><th>Campaign</th><th>Opps</th><th>Won</th><th>Win %</th><th>Cash</th><th>Signal</th></tr></thead>
-          <tbody>{data.campaigns.map((c) => <tr key={c.campaign_id}><td>{c.campaign_name}</td><td>{c.opportunities}</td><td>{c.confirmed}</td><td>{pct(c.win_rate_pct)}</td><td>{lakh(c.cash_received_inr)}</td><td><Signal s={c.signal} /></td></tr>)}</tbody>
+          <thead><tr><th>Campaign</th><th>Channel</th><th>Brands</th><th>Opps</th><th>Won</th><th>Win %</th><th>Confirmed</th><th>Cash</th><th>Signal</th><th>Why</th></tr></thead>
+          <tbody>{data.campaigns.map((c) => <tr key={c.campaign_id}><td><b>{c.campaign_name}</b></td><td className="muted">{c.channel}</td><td>{c.brands_touched}</td><td>{c.opportunities}</td><td>{c.confirmed}</td><td>{pct(c.win_rate_pct)}</td><td>{lakh(c.confirmed_value_inr)}</td><td>{lakh(c.cash_received_inr)}</td><td><Signal s={c.signal} /></td><td className="muted small">{c.signal_reasons.join('; ')}</td></tr>)}</tbody>
         </table>
       </Card>
 
-      <Card title={`Needs attention (${attention.length})`}>
+      <Card className="span2" title={`Needs attention (${attention.length})`}>
         {!attention.length ? <p className="muted">Nothing flagged for this date.</p> : (
-          <ul className="attn">{attention.slice(0, 12).map((a, i) => <li key={i} onClick={() => setView(a.go)}><b>{a.type}</b> · {a.what}<span>{a.detail}</span></li>)}</ul>
+          <ul className="attn cols">{attention.slice(0, 12).map((a, i) => <li key={i} onClick={() => setView(a.go)}><div><span className="k">{a.type}</span>{a.what}</div><span>{a.detail}</span></li>)}</ul>
         )}
       </Card>
     </div>

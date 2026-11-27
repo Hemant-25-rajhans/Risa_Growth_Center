@@ -35,18 +35,18 @@ export default function App() {
   return (
     <div className={`shell ${copilotOpen ? 'with-copilot' : ''}`}>
       <aside className="nav">
-        <div className="brand"><div className="logo">RG</div><div><b>RISA Growth Center</b><small>Sponsorship command center</small></div></div>
-        {VIEWS.map(([k, l]) => <button key={k} className={view === k ? 'active' : ''} onClick={() => setView(k)}>{l}</button>)}
+        <div className="brand"><div className="word">RISA</div><small>Growth Center · Sponsorship</small></div>
+        {VIEWS.map(([k, l], i) => <button key={k} className={view === k ? 'active' : ''} onClick={() => setView(k)}><span className="n">{String(i + 1).padStart(2, '0')}</span>{l}</button>)}
         <div className="nav-foot">
-          <div className="goal">Goal: maximise sponsorship <b>cash collected before the fest</b> (12–13 Apr 2025)</div>
+          <div className="goal"><div className="eyebrow">North star</div>Maximise sponsorship <b>cash collected before the fest</b>, 12–13 Apr 2025.</div>
           <button className="ghost" onClick={() => setCopilotOpen((o) => !o)}>{copilotOpen ? 'Hide' : 'Open'} AI copilot</button>
         </div>
       </aside>
       <main>
         <header className="topbar">
           <div>
+            <div className="eyebrow">CampusFest 2025 · Chennai · Synthetic data · Snapshot = end of day IST</div>
             <h1>{VIEWS.find((v) => v[0] === view)[1]}</h1>
-            <p className="muted">CampusFest 2025 · synthetic data · snapshot = end of selected day (IST)</p>
           </div>
           <div className="asof">
             <label>As of</label>

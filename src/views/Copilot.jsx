@@ -69,12 +69,13 @@ export default function Copilot({ asOf, refresh, notify, onClose }) {
 
   return (
     <aside className="copilot">
-      <div className="ch"><div><b>AI Growth Analyst</b><small>Answers from live app data · as of {asOf}</small></div><div><button className="sm ghost" onClick={() => setMsgs([])}>Clear</button><button className="sm ghost" onClick={onClose}>✕</button></div></div>
+      <div className="ch"><div><b><span className="live" />RISA Copilot</b><small>Live data · as of {asOf}</small></div><div><button className="sm ghost" onClick={() => setMsgs([])}>Clear</button><button className="sm ghost" onClick={onClose}>✕</button></div></div>
       <div className="msgs">
         {!msgs.length && (
           <div className="intro">
             <p>Ask about funnel performance, campaigns, deals, collections or tasks. Every number comes from a database query and is labelled <i>source</i>, <i>simulated</i> or <i>assumption</i>. Changes are only proposed: you confirm them.</p>
-            {SUGGEST.map((s) => <button key={s} className="sugg" onClick={() => send(s)}>{s}</button>)}
+            <div className="eyebrow" style={{ margin: '14px 0 4px' }}>Try asking</div>
+            {SUGGEST.map((s, i) => <button key={s} className="sugg" onClick={() => send(s)}><span className="n">{String(i + 1).padStart(2, '0')}</span>{s}</button>)}
           </div>
         )}
         {msgs.map((m, i) => (
@@ -88,7 +89,7 @@ export default function Copilot({ asOf, refresh, notify, onClose }) {
             )}
           </div>
         ))}
-        {busy && <div className="msg assistant thinking"><span className="spinner" /> Querying the data…</div>}
+        {busy && <div className="msg assistant thinking"><span className="spinner" /> Querying live data…</div>}
         <div ref={end} />
       </div>
       <form className="ask" onSubmit={(e) => { e.preventDefault(); send(); }}>
