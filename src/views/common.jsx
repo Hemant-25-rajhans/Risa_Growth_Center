@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { mutate } from '../api.js';
 
 export const Tag = ({ kind }) => {
-  const m = { source: ['src', 'Source data'], simulated: ['sim', 'Simulated'], assumption: ['asm', 'Assumption'], user: ['usr', 'User-edited'] }[kind];
+  const m = { source: ['src', 'Source'], simulated: ['sim', 'Simulated'], assumption: ['asm', 'Assumption'], user: ['usr', 'User-edited'] }[kind];
   return <span className={`tag ${m[0]}`} title={m[1]}>{m[1]}</span>;
 };
 

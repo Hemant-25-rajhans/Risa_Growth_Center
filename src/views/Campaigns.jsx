@@ -42,15 +42,16 @@ function CampaignRow({ c, master, refresh, notify, team }) {
 }
 
 export default function Campaigns({ data, refresh, notify }) {
-  const chart = data.campaigns.map((c) => ({ name: c.campaign_name.replace(' Introductions', ' Intros').replace('Brand ', ''), confirmed: +(c.confirmed_value_inr / 1e5).toFixed(2), cash: +(c.cash_received_inr / 1e5).toFixed(2), pipeline: +(c.weighted_pipeline_inr / 1e5).toFixed(2) }));
+  const SHORT = { SC01: 'Cold email', SC02: 'Warm intros', SC03: 'LinkedIn', SC04: 'Inbound form', SC05: 'Creator refs', SC06: 'Revival' };
+  const chart = data.campaigns.map((c) => ({ name: SHORT[c.campaign_id] || c.campaign_name, confirmed: +(c.confirmed_value_inr / 1e5).toFixed(2), cash: +(c.cash_received_inr / 1e5).toFixed(2), pipeline: +(c.weighted_pipeline_inr / 1e5).toFixed(2) }));
   const th = data.config.THRESHOLDS;
   return (
     <div className="grid one">
       <Card title="Value by campaign (₹ lakh)">
         <ResponsiveContainer width="100%" height={240}>
           <BarChart data={chart} margin={{ left: -10 }}>
-            <CartesianGrid strokeDasharray="3 3" stroke="#eef0f3" /><XAxis dataKey="name" tick={{ fontSize: 11 }} /><YAxis tick={{ fontSize: 11 }} /><Tooltip /><Legend wrapperStyle={{ fontSize: 12 }} />
-            <Bar dataKey="confirmed" name="Confirmed value" fill="#4338ca" /><Bar dataKey="cash" name="Cash received (simulated)" fill="#0f766e" /><Bar dataKey="pipeline" name="Weighted open pipeline" fill="#c7d2fe" />
+            <CartesianGrid stroke="#efefec" vertical={false} /><XAxis dataKey="name" tick={{ fontSize: 11 }} /><YAxis tick={{ fontSize: 11 }} /><Tooltip /><Legend wrapperStyle={{ fontSize: 12 }} />
+            <Bar dataKey="confirmed" name="Confirmed value" fill="#0055ff" /><Bar dataKey="cash" name="Cash received (simulated)" fill="#0a0a0a" /><Bar dataKey="pipeline" name="Weighted open pipeline" fill="#bcd0ff" />
           </BarChart>
         </ResponsiveContainer>
       </Card>

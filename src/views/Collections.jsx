@@ -10,7 +10,7 @@ export default function Collections({ data, asOf, refresh, notify }) {
   const k = data.kpis;
   const rows = data.tranches.filter((x) => (filter === 'all' ? true : filter === 'unpaid' ? x.unpaid_inr > 0 : x.status === filter)).sort((a, b) => b.days_overdue - a.days_overdue || b.unpaid_inr - a.unpaid_inr);
   const aging = Object.entries(data.receivables_aging_inr).map(([name, v]) => ({ name, lakh: +(v / 1e5).toFixed(2) }));
-  const colors = ['#94a3b8', '#f59e0b', '#ea580c', '#b91c1c', '#64748b'];
+  const colors = ['#bcd0ff', '#5c8dff', '#0055ff', '#0a0a0a', '#a3a3a3'];
   return (
     <div className="grid">
       <div className="kpis">
@@ -19,10 +19,11 @@ export default function Collections({ data, asOf, refresh, notify }) {
         <Kpi label="Received before fest" tag="simulated" value={lakh(k.cash_received_before_fest_inr)} />
         <Kpi label="Outstanding" tag="simulated" value={lakh(k.outstanding_inr)} />
         <Kpi label="Overdue" tag="simulated" value={lakh(k.overdue_inr)} tone={k.overdue_inr ? 'warn' : ''} />
+        <Kpi label={`Overdue > ${data.config.THRESHOLDS.overdueDaysEscalate} days (escalate)`} tag="simulated" value={lakh(data.tranches.filter((x) => x.status === 'overdue' && x.days_overdue > data.config.THRESHOLDS.overdueDaysEscalate).reduce((s, x) => s + x.unpaid_inr, 0))} sub={`${data.tranches.filter((x) => x.status === 'overdue' && x.days_overdue > data.config.THRESHOLDS.overdueDaysEscalate).length} tranches`} />
       </div>
       <Card title="Receivables aging (unpaid, ₹ lakh)" right={<Tag kind="simulated" />}>
         <ResponsiveContainer width="100%" height={220}>
-          <BarChart data={aging} margin={{ left: -10 }}><CartesianGrid strokeDasharray="3 3" stroke="#eef0f3" /><XAxis dataKey="name" tick={{ fontSize: 11 }} /><YAxis tick={{ fontSize: 11 }} /><Tooltip /><Bar dataKey="lakh" name="₹ lakh">{aging.map((_, i) => <Cell key={i} fill={colors[i]} />)}</Bar></BarChart>
+          <BarChart data={aging} margin={{ left: -10 }}><CartesianGrid stroke="#efefec" vertical={false} /><XAxis dataKey="name" tick={{ fontSize: 11 }} /><YAxis tick={{ fontSize: 11 }} /><Tooltip /><Bar dataKey="lakh" name="₹ lakh">{aging.map((_, i) => <Cell key={i} fill={colors[i]} />)}</Bar></BarChart>
         </ResponsiveContainer>
         <p className="fine">Terms used for every cash deal: 50% advance within 14 days of confirmation, balance due 10 Apr (2 days before the fest). This follows Shaastra MoU practice. The provided dataset has no payment records, so seed receipts are simulated. Payments you record here are stored as real entries.</p>
       </Card>
