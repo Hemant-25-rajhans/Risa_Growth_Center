@@ -1,0 +1,524 @@
+[
+{
+"opportunity_id": "O044",
+"opportunity_name": "Daybreak Collective festival partnership",
+"brand_id": "A043",
+"primary_contact_id": "SCON085",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-01-23T09:00:00+05:30"
+},
+{
+"opportunity_id": "O004",
+"opportunity_name": "Mosaic Mobility festival partnership",
+"brand_id": "A003",
+"primary_contact_id": "SCON005",
+"sponsor_campaign_id": "SC04",
+"support_type": "cash",
+"created_at": "2025-03-20T09:00:00+05:30"
+},
+{
+"opportunity_id": "O048",
+"opportunity_name": "Evergreen Pantry festival partnership",
+"brand_id": "A047",
+"primary_contact_id": "SCON093",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-02-20T09:00:00+05:30"
+},
+{
+"opportunity_id": "O040",
+"opportunity_name": "Daybreak Devices festival partnership",
+"brand_id": "A039",
+"primary_contact_id": "SCON077",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-02-25T09:00:00+05:30"
+},
+{
+"opportunity_id": "O041",
+"opportunity_name": "Daybreak Active festival partnership",
+"brand_id": "A040",
+"primary_contact_id": "SCON079",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-03-04T09:00:00+05:30"
+},
+{
+"opportunity_id": "O036",
+"opportunity_name": "Cedar Threads festival partnership",
+"brand_id": "A035",
+"primary_contact_id": "SCON069",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-01-28T09:00:00+05:30"
+},
+{
+"opportunity_id": "O029",
+"opportunity_name": "Cedar Studio festival partnership",
+"brand_id": "A028",
+"primary_contact_id": "SCON055",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-02-09T09:00:00+05:30"
+},
+{
+"opportunity_id": "O027",
+"opportunity_name": "Bramble Works festival partnership",
+"brand_id": "A026",
+"primary_contact_id": "SCON051",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-03-01T09:00:00+05:30"
+},
+{
+"opportunity_id": "O035",
+"opportunity_name": "Cedar Wellness festival partnership",
+"brand_id": "A034",
+"primary_contact_id": "SCON067",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-01-21T09:00:00+05:30"
+},
+{
+"opportunity_id": "O006",
+"opportunity_name": "Cobalt Learning festival partnership",
+"brand_id": "A005",
+"primary_contact_id": "SCON009",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-02-15T09:00:00+05:30"
+},
+{
+"opportunity_id": "O021",
+"opportunity_name": "Bramble Active festival partnership",
+"brand_id": "A020",
+"primary_contact_id": "SCON039",
+"sponsor_campaign_id": "SC04",
+"support_type": "cash",
+"created_at": "2025-03-15T09:00:00+05:30"
+},
+{
+"opportunity_id": "O046",
+"opportunity_name": "Daybreak Threads festival partnership",
+"brand_id": "A045",
+"primary_contact_id": "SCON089",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-02-06T09:00:00+05:30"
+},
+{
+"opportunity_id": "O011",
+"opportunity_name": "Aster Active festival partnership",
+"brand_id": "A010",
+"primary_contact_id": "SCON019",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-02-13T09:00:00+05:30"
+},
+{
+"opportunity_id": "O049",
+"opportunity_name": "Evergreen Studio festival partnership",
+"brand_id": "A048",
+"primary_contact_id": "SCON095",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-02-27T09:00:00+05:30"
+},
+{
+"opportunity_id": "O058",
+"opportunity_name": "Fable Pantry festival partnership",
+"brand_id": "A057",
+"primary_contact_id": "SCON113",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-03-01T09:00:00+05:30"
+},
+{
+"opportunity_id": "O043",
+"opportunity_name": "Daybreak Living festival partnership",
+"brand_id": "A042",
+"primary_contact_id": "SCON083",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-03-18T09:00:00+05:30"
+},
+{
+"opportunity_id": "O012",
+"opportunity_name": "Aster Learning festival partnership",
+"brand_id": "A011",
+"primary_contact_id": "SCON021",
+"sponsor_campaign_id": "SC04",
+"support_type": "cash",
+"created_at": "2025-02-16T09:00:00+05:30"
+},
+{
+"opportunity_id": "O015",
+"opportunity_name": "Aster Wellness festival partnership",
+"brand_id": "A014",
+"primary_contact_id": "SCON027",
+"sponsor_campaign_id": "SC04",
+"support_type": "cash",
+"created_at": "2025-02-25T09:00:00+05:30"
+},
+{
+"opportunity_id": "O017",
+"opportunity_name": "Aster Works festival partnership",
+"brand_id": "A016",
+"primary_contact_id": "SCON031",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-03-03T09:00:00+05:30"
+},
+{
+"opportunity_id": "O025",
+"opportunity_name": "Bramble Wellness festival partnership",
+"brand_id": "A024",
+"primary_contact_id": "SCON047",
+"sponsor_campaign_id": "SC02",
+"support_type": "in_kind",
+"created_at": "2025-03-02T09:00:00+05:30"
+},
+{
+"opportunity_id": "O022",
+"opportunity_name": "Bramble Learning festival partnership",
+"brand_id": "A021",
+"primary_contact_id": "SCON041",
+"sponsor_campaign_id": "SC02",
+"support_type": "cash",
+"created_at": "2025-03-18T09:00:00+05:30"
+},
+{
+"opportunity_id": "O010",
+"opportunity_name": "Aster Devices festival partnership",
+"brand_id": "A009",
+"primary_contact_id": "SCON017",
+"sponsor_campaign_id": "SC02",
+"support_type": "cash",
+"created_at": "2025-02-10T09:00:00+05:30"
+},
+{
+"opportunity_id": "O008",
+"opportunity_name": "Aster Pantry festival partnership",
+"brand_id": "A007",
+"primary_contact_id": "SCON013",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-02-04T09:00:00+05:30"
+},
+{
+"opportunity_id": "O034",
+"opportunity_name": "Cedar Collective festival partnership",
+"brand_id": "A033",
+"primary_contact_id": "SCON065",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-03-16T09:00:00+05:30"
+},
+{
+"opportunity_id": "O028",
+"opportunity_name": "Cedar Pantry festival partnership",
+"brand_id": "A027",
+"primary_contact_id": "SCON053",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-03-09T09:00:00+05:30"
+},
+{
+"opportunity_id": "O054",
+"opportunity_name": "Evergreen Collective festival partnership",
+"brand_id": "A053",
+"primary_contact_id": "SCON105",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-02-01T09:00:00+05:30"
+},
+{
+"opportunity_id": "O055",
+"opportunity_name": "Evergreen Wellness festival partnership",
+"brand_id": "A054",
+"primary_contact_id": "SCON107",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-02-08T09:00:00+05:30"
+},
+{
+"opportunity_id": "O026",
+"opportunity_name": "Bramble Threads festival partnership",
+"brand_id": "A025",
+"primary_contact_id": "SCON049",
+"sponsor_campaign_id": "SC05",
+"support_type": "in_kind",
+"created_at": "2025-03-09T09:00:00+05:30"
+},
+{
+"opportunity_id": "O050",
+"opportunity_name": "Evergreen Devices festival partnership",
+"brand_id": "A049",
+"primary_contact_id": "SCON097",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-03-06T09:00:00+05:30"
+},
+{
+"opportunity_id": "O014",
+"opportunity_name": "Aster Collective festival partnership",
+"brand_id": "A013",
+"primary_contact_id": "SCON025",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-02-22T09:00:00+05:30"
+},
+{
+"opportunity_id": "O005",
+"opportunity_name": "Harbor Beverages festival partnership",
+"brand_id": "A004",
+"primary_contact_id": "SCON007",
+"sponsor_campaign_id": "SC02",
+"support_type": "in_kind",
+"created_at": "2025-02-05T09:00:00+05:30"
+},
+{
+"opportunity_id": "O057",
+"opportunity_name": "Evergreen Works festival partnership",
+"brand_id": "A056",
+"primary_contact_id": "SCON111",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-02-22T09:00:00+05:30"
+},
+{
+"opportunity_id": "O003",
+"opportunity_name": "Juniper Foods festival partnership",
+"brand_id": "A002",
+"primary_contact_id": "SCON003",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-02-01T09:00:00+05:30"
+},
+{
+"opportunity_id": "O045",
+"opportunity_name": "Daybreak Wellness festival partnership",
+"brand_id": "A044",
+"primary_contact_id": "SCON087",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-01-30T09:00:00+05:30"
+},
+{
+"opportunity_id": "O042",
+"opportunity_name": "Daybreak Learning festival partnership",
+"brand_id": "A041",
+"primary_contact_id": "SCON081",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-03-11T09:00:00+05:30"
+},
+{
+"opportunity_id": "O013",
+"opportunity_name": "Aster Living festival partnership",
+"brand_id": "A012",
+"primary_contact_id": "SCON023",
+"sponsor_campaign_id": "SC02",
+"support_type": "cash",
+"created_at": "2025-02-19T09:00:00+05:30"
+},
+{
+"opportunity_id": "O023",
+"opportunity_name": "Bramble Living festival partnership",
+"brand_id": "A022",
+"primary_contact_id": "SCON043",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-03-21T09:00:00+05:30"
+},
+{
+"opportunity_id": "O001",
+"opportunity_name": "Beardo festival partnership",
+"brand_id": "A001",
+"primary_contact_id": "SCON001",
+"sponsor_campaign_id": "SC02",
+"support_type": "cash",
+"created_at": "2025-03-03T11:00:00+05:30"
+},
+{
+"opportunity_id": "O039",
+"opportunity_name": "Daybreak Studio festival partnership",
+"brand_id": "A038",
+"primary_contact_id": "SCON075",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-02-18T09:00:00+05:30"
+},
+{
+"opportunity_id": "O019",
+"opportunity_name": "Bramble Studio festival partnership",
+"brand_id": "A018",
+"primary_contact_id": "SCON035",
+"sponsor_campaign_id": "SC02",
+"support_type": "cash",
+"created_at": "2025-03-09T09:00:00+05:30"
+},
+{
+"opportunity_id": "O053",
+"opportunity_name": "Evergreen Living festival partnership",
+"brand_id": "A052",
+"primary_contact_id": "SCON103",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-01-25T09:00:00+05:30"
+},
+{
+"opportunity_id": "O032",
+"opportunity_name": "Cedar Learning festival partnership",
+"brand_id": "A031",
+"primary_contact_id": "SCON061",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-03-02T09:00:00+05:30"
+},
+{
+"opportunity_id": "O047",
+"opportunity_name": "Daybreak Works festival partnership",
+"brand_id": "A046",
+"primary_contact_id": "SCON091",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-02-13T09:00:00+05:30"
+},
+{
+"opportunity_id": "O033",
+"opportunity_name": "Cedar Living festival partnership",
+"brand_id": "A032",
+"primary_contact_id": "SCON063",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-03-09T09:00:00+05:30"
+},
+{
+"opportunity_id": "O052",
+"opportunity_name": "Evergreen Learning festival partnership",
+"brand_id": "A051",
+"primary_contact_id": "SCON101",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-03-20T09:00:00+05:30"
+},
+{
+"opportunity_id": "O024",
+"opportunity_name": "Bramble Collective festival partnership",
+"brand_id": "A023",
+"primary_contact_id": "SCON045",
+"sponsor_campaign_id": "SC04",
+"support_type": "in_kind",
+"created_at": "2025-02-23T09:00:00+05:30"
+},
+{
+"opportunity_id": "O009",
+"opportunity_name": "Aster Studio festival partnership",
+"brand_id": "A008",
+"primary_contact_id": "SCON015",
+"sponsor_campaign_id": "SC04",
+"support_type": "cash",
+"created_at": "2025-02-07T09:00:00+05:30"
+},
+{
+"opportunity_id": "O056",
+"opportunity_name": "Evergreen Threads festival partnership",
+"brand_id": "A055",
+"primary_contact_id": "SCON109",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-02-15T09:00:00+05:30"
+},
+{
+"opportunity_id": "O020",
+"opportunity_name": "Bramble Devices festival partnership",
+"brand_id": "A019",
+"primary_contact_id": "SCON037",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-03-12T09:00:00+05:30"
+},
+{
+"opportunity_id": "O037",
+"opportunity_name": "Cedar Works festival partnership",
+"brand_id": "A036",
+"primary_contact_id": "SCON071",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-02-04T09:00:00+05:30"
+},
+{
+"opportunity_id": "O031",
+"opportunity_name": "Cedar Active festival partnership",
+"brand_id": "A030",
+"primary_contact_id": "SCON059",
+"sponsor_campaign_id": "SC03",
+"support_type": "cash",
+"created_at": "2025-02-23T09:00:00+05:30"
+},
+{
+"opportunity_id": "O007",
+"opportunity_name": "Maple Devices festival partnership",
+"brand_id": "A006",
+"primary_contact_id": "SCON011",
+"sponsor_campaign_id": "SC05",
+"support_type": "cash",
+"created_at": "2025-02-20T09:00:00+05:30"
+},
+{
+"opportunity_id": "O016",
+"opportunity_name": "Aster Threads festival partnership",
+"brand_id": "A015",
+"primary_contact_id": "SCON029",
+"sponsor_campaign_id": "SC02",
+"support_type": "cash",
+"created_at": "2025-02-28T09:00:00+05:30"
+},
+{
+"opportunity_id": "O038",
+"opportunity_name": "Daybreak Pantry festival partnership",
+"brand_id": "A037",
+"primary_contact_id": "SCON073",
+"sponsor_campaign_id": "SC06",
+"support_type": "cash",
+"created_at": "2025-02-11T09:00:00+05:30"
+},
+{
+"opportunity_id": "O018",
+"opportunity_name": "Bramble Pantry festival partnership",
+"brand_id": "A017",
+"primary_contact_id": "SCON033",
+"sponsor_campaign_id": "SC04",
+"support_type": "cash",
+"created_at": "2025-03-06T09:00:00+05:30"
+},
+{
+"opportunity_id": "O002",
+"opportunity_name": "Beardo additional sampling activation",
+"brand_id": "A001",
+"primary_contact_id": "SCON001",
+"sponsor_campaign_id": "SC02",
+"support_type": "cash",
+"created_at": "2025-03-24T09:00:00+05:30"
+},
+{
+"opportunity_id": "O051",
+"opportunity_name": "Evergreen Active festival partnership",
+"brand_id": "A050",
+"primary_contact_id": "SCON099",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-03-13T09:00:00+05:30"
+},
+{
+"opportunity_id": "O030",
+"opportunity_name": "Cedar Devices festival partnership",
+"brand_id": "A029",
+"primary_contact_id": "SCON057",
+"sponsor_campaign_id": "SC01",
+"support_type": "cash",
+"created_at": "2025-02-16T09:00:00+05:30"
+}
+]
