@@ -12,6 +12,29 @@ The app is the team's operating console for sponsorship. It has five parts:
 - **Execute:** campaigns, deals, payments and tasks, all with saved edits.
 - **AI Growth Analyst:** a Gemini copilot that answers only from the live data and drafts actions for you to confirm.
 
+## Contents
+
+1. [Why cash collected, and why this framing](#1-why-cash-collected-and-why-this-framing)
+2. [What is real data, what is simulated, what is assumed](#2-what-is-real-data-what-is-simulated-what-is-assumed)
+3. [Key findings from the provided data](#3-key-findings-from-the-provided-data-as-of-20-apr-2025)
+4. [Growth strategy (summary of the 3 slides)](#4-growth-strategy-summary-of-the-3-slides)
+5. [Product](#5-product)
+6. [Setup](#6-setup)
+7. [Tools used](#7-tools-used)
+8. [Testing done](#8-testing-done)
+9. [Known limitations](#9-known-limitations)
+10. [Model appendix (detail behind the slides)](#10-model-appendix-detail-behind-the-slides)
+    - [A1. Full funnel and how to reproduce each row](#a1-full-funnel-and-how-to-reproduce-each-row)
+    - [A2. Every assumption, with its source](#a2-every-assumption-with-its-source)
+    - [A3. Bet scores and CR-weeks](#a3-bet-scores-and-cr-weeks)
+    - [A4. Payment-terms test design](#a4-payment-terms-test-design)
+    - [A5. Sensitivity and downside](#a5-sensitivity-and-downside)
+    - [A6. Shaastra evidence: what it supports and what it does not](#a6-shaastra-evidence-what-it-supports-and-what-it-does-not)
+    - [A7. Risks per bet and review rules](#a7-risks-per-bet-and-review-rules)
+    - [A8. Sources](#a8-sources)
+
+**Method in one line.** I used RISA's dataset to form the growth hypotheses, checked them against Shaastra 2026's sponsorship outcomes, and revised the assumptions and ranking from what I found. Where the evidence could not establish an uplift, I kept it as an assumption and designed a test.
+
 ---
 
 ## 1. Why cash collected, and why this framing
@@ -92,13 +115,14 @@ Shaastra's **ratios and lessons** are used, never its rupee amounts. CampusFest'
 **Why Chennai:**
 - About 30% of India's automobile industry, and Tamil Nadu makes about 40% of India's EVs (sources: Wikipedia, *Automotive industry in Chennai*; Down To Earth).
 - India's SaaS hub: Zoho, Freshworks and Postman (source: Inc42).
-- So mobility and tech budgets sit next door. The author has worked on Shaastra's sponsorship side.
+- So mobility and tech budgets sit next door.
+- **The author:** Co-Curricular Affairs Secretary at IIT Madras, the top decision-maker for Shaastra; signed a ₹2Cr deal for IITM, part of which goes to a fest.
 
 **Business equation:**
 
 > cash before fest = Σ sources (prospects × meeting rate × proposal rate × win rate × avg deal × (1 − in-kind share) × share paid before the fest)
 
-**Model** (`model/target_model.py`; base = 12-week window as in 2025 / stretch = 5-month runway):
+**Model** (`model/target_model.py`; base = 12-week window as in 2025 / **stretch = ₹48.1L, conditional on a 20-week runway**). Win rate is measured on decided deals and applied after the meeting and proposal rates; see [A1](#a1-full-funnel-and-how-to-reproduce-each-row).
 
 | Source | Prospects | Meet · proposal · win | Avg deal | Pre-fest ₹L | Basis |
 |---|---|---|---|---|---|
@@ -126,7 +150,7 @@ Checks:
 - **Tech employers** (new; S): hiring and problem statements.
 
 **Pick and price:**
-- **Selection criteria:** audience fit; delivery under 30% of the fee (A); a 50% advance before 10 April (S); a warm route.
+- **Selection criteria:** audience fit; delivery under 30% of the fee (A, a proposed cutoff to be set with the Finance team; see [A2](#a2-every-assumption-with-its-source)); a 50% advance before 10 April (S); a warm route.
 - **Tiers:** Title ₹1.5L+, Platinum ₹1–1.5L, Gold ₹60k+ (D).
 - **Top assets only at Title.** Shaastra gave arches away at ₹9–10L (S).
 
@@ -134,48 +158,44 @@ Checks:
 
 **Framework.** Score = (expected pre-fest ₹ − budget) ÷ CR-weeks; the win probability is already inside the ₹.
 - **Gate:** net-positive after delivery cost. At Shaastra, CAT paid ₹15.4L but its event cost about ₹12L (S).
+- **CR-weeks** = meetings ÷ 3 a week + setup (A); see [A3](#a3-bet-scores-and-cr-weeks).
 - **Execution order:** cost of delay, so renewals and the runway start first.
 
 | # | Bet | ₹L base / stretch | Cost · CR-weeks · when | Test → KPI | Score |
 |---|---|---|---|---|---|
-| 1 | Payment-linked deliverables + fewer slabs | +2.9 / +9.7 (inside rows) | ₹0 · 2 · Nov | Alternate terms on 12 proposals → sign rate, advances on time | 1.5 |
-| 2 | Warm-intro engine (partners, alumni, placement cell, creators) | 9.4 / 24.1 | ₹35k · 9.9 · Dec | 2 asks per partner → intros a week, meet % | 0.9 |
-| 3 | Renewals with ROI report + 2-year MoU | 7.6 / 12.7 | ₹10k · 10 · Dec | ROI report in week 1 → 18 of 24 met by week 3 | 0.7 |
-| 4 | New logos: public tier page + rival-fest list | 4.8 / 11.2 | ₹8k · 8.8 · Dec | Qualified forms a week, list meeting rate | 0.5 |
-| 5 | Start 5 months out, not 12 weeks | 0 / +16.3 (inside rows) | ₹0 · 4 · Nov | 10 proposals out by 15 Jan | stretch |
+| 1 | Payment-linked deliverables + fewer slabs | +2.9 / +9.7 (modelled, inside rows) | ₹0 · 2 · week 0 | Split 12 proposals → cash in 14 days per proposal; guardrail: sign rate ([A4](#a4-payment-terms-test-design)) | 1.5 |
+| 2 | Warm-intro engine (partners, alumni, placement cell, creators) | 9.4 / 24.1 | ₹35k · 9.9 · weeks 1–12 | 2 asks per partner → intros a week, meet % | 0.9 |
+| 3 | Renewals with ROI report + 2-year MoU | 7.6 / 12.7 | ₹10k · 10 · weeks 1–6 | ROI report in week 1 → 18 of 24 met by week 3 | 0.7 |
+| 4 | New logos: public tier page + rival-fest list | 4.8 / 11.2 | ₹8k · 8.8 · weeks 1–12 | Qualified forms a week, list meeting rate | 0.5 |
+| 5 | Start 5 months out, not 12 weeks | 0 / +16.3 (modelled, inside rows) | ₹0 · 4 · November start | 10 proposals out by 15 Jan | stretch |
 
-**Overlap.** Rows 2–4 add up to ₹21.8L. Bets 1 and 5 raise cash inside them, so they are not added again. Total budget: ₹53k.
+**Overlap.** The +₹2.9L and +₹16.3L are modelled uplifts to be tested, not observed results. Rows 2–4 add up to ₹21.8L. Bets 1 and 5 raise cash inside them, so they are not added again. Total budget: ₹53k.
 
 **Double down / deprioritise / reject**
 - **Double down on 1–3:** ₹17.0L of the ₹21.8L base.
-- **Deprioritise 4 and 5:** bet 4 is capped at 30 list prospects; bet 5 runs only if the team is staffed by 1 Nov.
+- **Deprioritise:** bet 4, capped at 30 list prospects; bet 5, run only if the team is staffed by 1 Nov; **PSU/bank outreach**, unless the contacts are already warm. Shaastra 2026's broad PSU outreach converted only BHEL (₹1L, S). This is a priority call for this campaign, not proof that PSUs never pay: large anchored deals through established relationships are a separate track.
 - **Reject:**
   - mass cold email and LinkedIn (0 of 23 won; all 26 deals still open at the end of 2025 were cold, D)
-  - a broad PSU/bank track (Shaastra 2026: only BHEL converted, ₹1L, S)
   - custom events per sponsor (6 custom hackathons overloaded Shaastra's events team, S)
   - in-kind counted as revenue (₹10.7L in kind, ₹1.4L of real savings, S)
 
 ### Slide 3 — How I'll know
 
-**Calendar:**
-- Nov: prep
-- Dec: renewals and intros
-- Jan–Feb: pitching
-- Early March: MoUs signed
-- Within 14 days of signing: 50% advance
-- By 10 April: balance paid
-- 12–13 April: fest
+**Calendars:**
+- **Base (12 weeks, as in 2025):** pitching from 20 Jan → MoUs by mid-March → 50% advance within 14 days of signing → balance by 10 April → fest 12–13 April.
+- **Stretch (20 weeks):** adds November prep (slabs, deck, lead list) and December renewals and intros, then the same January–April path.
 
 | Bet | Variable · early signal | Scale if → do | Change if → do | Stop if → do |
 |---|---|---|---|---|
-| 1 Terms | Advance in ≤14 days · 6 proposals by week 4 | Sign rate within 10 points of old terms → all deals | 2 of 6 refuse → 30% advance + bonus | 20+ points below old terms after 12 → old terms |
-| 2 Intros | Intros a week · by week 3 | ≥3 a week, ≥60% meet → add alumni list | <1 a week → core team asks in person | <30% won of 5 decided → drop that group |
+| 1 Terms | Cash in 14 days per proposal · 6 proposals by week 4 | More cash per proposal than old terms, sign rate within 10 points → all deals | 2 of 6 refuse → 30% advance + bonus | Less cash per proposal than old terms after 12 → old terms |
+| 2 Intros | Intros a week · by week 3 | ≥3 a week, ≥60% meet → add alumni list | <1 a week → core team asks in person | <30% won of 5 decided → review loss reasons, then decide |
 | 3 Renewals | Renewal rate · 18 of 24 met by week 3 | ≥60% by week 6 → pitch upgrades | <50% by week 6 → core calls the top 10 | Dues 7+ days late → 75% advance |
-| 4 New logos | Qualified meetings · weeks 2–4 | ≥2 a week → boost the page | <40% qualified → change the form | 0 won of 5 decided → close the list |
-| 5 Runway | Proposals out · 10 by 15 Jan | On track → full stretch plan | Behind → move bet 4's owner to bet 3 | Not staffed by 1 Nov → base plan only |
+| 4 New logos | Qualified meetings · weeks 2–4 | ≥2 a week → boost the page | <40% qualified → change the form | 0 won of 5 decided → review reasons, then close the list |
+| 5 Runway | Proposals out · 10 by 15 Jan (stretch) | On track → full stretch plan | Behind → move bet 4's owner to bet 3 | Not staffed by 1 Nov → base plan only |
 
 **Guardrails and denominators**
-- **Guardrails:** never trade win rate for speed; delivery cost under 30% of the fee; no top-tier asset below its tier.
+- **Guardrails:** accept a lower sign rate only if cash per proposal rises; delivery cost under 30% of the fee (set with Finance); no top-tier asset below its tier.
+- **Stop rules are review triggers.** Five decided deals is a small sample: the loss reasons decide the next action.
 - **Denominators:** every win rate uses decided deals (won + lost + withdrawn).
 
 The campaign signal rules in `lib/config.js` use the same thresholds:
@@ -278,3 +298,115 @@ Supabase Postgres (RLS on, no browser access; service-role key used only server-
 - **Associations, not causes.** Activation links don't show uplift. Lost-deal reasons are limited to the qualification text.
 - **No authentication.** It's a demo; anyone with the link can edit, and **Restore original data** resets everything.
 - **Gemini free tier** can rate-limit or return 503 under load. The app retries and falls back to a lighter model.
+
+---
+
+## 10. Model appendix (detail behind the slides)
+
+Tags: **D** = provided CampusFest 2025 dataset · **S** = Shaastra 2026 benchmark · **A** = assumption. Run `python3 model/target_model.py` to reproduce every number below.
+
+### A1. Full funnel and how to reproduce each row
+
+Each source row is: prospects × meeting rate × proposal rate (of meetings) × win rate (of proposals) × average deal × 0.89 cash share × share paid before the fest.
+
+| Source | Prospects (base / stretch) | Meeting | Proposal | Win (base / stretch) | Avg deal (base / stretch) | Paid pre-fest (base / stretch) | Pre-fest ₹L (base / stretch) |
+|---|---|---|---|---|---|---|---|
+| Renewals | 24 / 24 | 100% | 95% | 50% / 65% | ₹93k / ₹1.07L | 80% / 90% | 7.55 / 12.70 |
+| Warm intros | 12 / 25 | 90% | 85% | 70% / 80% | ₹98k / ₹1.05L | 85% / 92% | 4.76 / 13.15 |
+| Creator referrals | 20 / 35 | 79% | 60% | 75% / 85% | ₹87k / ₹95k | 85% / 92% | 4.68 / 10.97 |
+| Inbound page | 17 / 30 | 76% | 54% | 80% / 90% | ₹96k / ₹1.0L | 85% / 92% | 4.05 / 9.07 |
+| Rival-fest list | 30 / 50 | 25% | 60% | 25% / 35% | ₹90k / ₹1.0L | 85% / 92% | 0.77 / 2.15 |
+| **Total** | **103 / 164** | | | **31.6 / 57.9 deals** | | **83% / 91%** | **21.81 / 48.05** |
+
+Worked example (warm intros, base): 12 × 0.90 × 0.85 × 0.70 × ₹98,000 × 0.89 × 0.85 = ₹4.76L.
+
+Base totals: 103 prospects → 71.0 meetings → 52.9 proposals → 31.6 deals → ₹29.46L signed → ₹26.22L cash value → ₹21.81L before the fest. Stretch: 164 → 109.5 → 78.3 → 57.9 → ₹59.02L → ₹52.53L → ₹48.05L.
+
+**Where the rates come from (D, at brand level, deduplicated):**
+- Warm introductions: 8 brands, 9 opportunities, 8 won of 9 decided, average ₹98k.
+- Creator referrals: 19 brands, 15 meetings (79%), 9 opportunities (60% of meetings), 9 of 9 won, average ₹87k.
+- Inbound form: 17 brands, 13 meetings (76%), 7 opportunities (54%), 7 of 7 won, average ₹96k.
+- Cold channels (email, LinkedIn, revival): 33 opportunities, 0 won. All 26 opportunities still open at the end of the 2025 campaign were from cold channels.
+- Win rates are cut by 10–30 points because the samples are small and a 100% rate will not repeat.
+
+### A2. Every assumption, with its source
+
+| Input | Value | Tag | Basis |
+|---|---|---|---|
+| In-kind share | 11% (cash share 0.89) | D | ₹2.4L of ₹22.4L confirmed was in-kind |
+| Renewal rate | 50% base / 65% stretch | S | Shaastra 2026 retention 48.5%; 65% assumes the ROI report and 2-year MoUs work |
+| Renewal upgrade | +15% deal size in stretch | S | Shaastra's retention sheet plans ₹166L → ₹199.7L (+20%) from retention, upgrades and new leads |
+| Paid before the fest, without payment terms | Renewals 65%, new deals 76% | S | ~₹1.3Cr of ~₹1.7Cr arrived before Shaastra 2026 (76%); admin-routed and long-standing sponsors paid late |
+| Paid before the fest, with payment terms (bet 1) | 80–85% base / 90–92% stretch | A | Modelled effect of releasing deliverables as tranches land; to be tested (A4) |
+| Delivery cost cutoff | Under 30% of the fee | A | Proposed cutoff so that a ₹1L deal leaves at least ₹70k for the fest. **To be set with the Finance team.** The CAT example (about ₹12L of cost on ₹15.4L, ~78%) shows the problem exists; it does not set the cutoff |
+| Advance | 50% within 14 days of signing | S | Shaastra MoU practice; sponsors have accepted up to 75% |
+| Rival-fest list rates | 25% meeting, 25% / 35% win | A | Untargeted cold won 0 of 23 (D); 20 of 106 Shaastra leads were high-probability (S) |
+| Capacity | 4 owners × 3 meetings a week | D / A | 4 owners in the dataset; 3 meetings a week is an assumption |
+| Budgets | ₹0 / ₹35k / ₹10k / ₹8k / ₹0 | A | Referral thank-yous, ROI report production, partner page |
+
+### A3. Bet scores and CR-weeks
+
+Score = (expected pre-fest cash − budget) ÷ CR-weeks. The win probability is already inside the cash figure. CR-weeks = meetings ÷ 3 a week + setup (A).
+
+| Bet | Base pre-fest cash | Budget | Meetings | Setup | CR-weeks | Score (₹L per CR-week) |
+|---|---|---|---|---|---|---|
+| 1 Payment terms | +₹2.93L (uplift inside rows) | ₹0 | 0 | 2 | 2 | 1.5 |
+| 2 Warm intros + creators | ₹9.44L | ₹35k | 26.6 | 1 | 9.9 | 0.9 |
+| 3 Renewals | ₹7.55L | ₹10k | 24.0 | 2 | 10 | 0.7 |
+| 4 New logos | ₹4.82L | ₹8k | 20.4 | 2 | 8.8 | 0.5 |
+| 5 Runway | ₹0 in base; +₹16.3L in stretch | ₹0 | — | 4 | 4 | stretch only (4.1 on stretch) |
+
+- Bet 5's +₹16.3L = stretch total (₹48.05L) − stretch rates applied to base volumes (₹31.71L).
+- Bets 1 and 5 lift cash inside rows 2–4, so they are not added again.
+- Ranking (score) is separate from execution order (cost of delay): renewals start first because sponsor budgets commit early.
+- "17 of 18 won" for bet 2 = warm intros 8 of 9 + creator referrals 9 of 9 decided.
+
+### A4. Payment-terms test design
+
+- **Design:** alternate old and new terms across the first 12 proposals, matched by source.
+- **Primary outcome:** cash collected within 14 days per proposal, compared with the old-terms group.
+- **Guardrail:** proposal-to-sign conversion. A lower sign rate is acceptable only if cash per proposal still rises.
+- **Read-out:** after 6 proposals (early look) and after 12 (decision).
+- **Limit:** 12 proposals is a directional check, not statistical proof. Treat the result as a reason to keep or change the terms, not as a measured uplift.
+
+### A5. Sensitivity and downside
+
+| Case | Pre-fest cash |
+|---|---|
+| Base | ₹21.81L |
+| Renewal rate 40% / 60% | ₹20.30L / ₹23.32L (±₹1.5L) |
+| All warm win rates −10 points | ₹20.00L |
+| No payment terms (bet 1 off) | ₹18.89L |
+| Downside: renewals 40%, no payment terms, rival list at 0 | ₹16.97L (still above 2025's simulated ₹14.2L) |
+
+The renewal rate is the biggest single lever.
+
+### A6. Shaastra evidence: what it supports and what it does not
+
+| Evidence (S) | Supports | Does not establish |
+|---|---|---|
+| Retention 48.5% | A 50% base renewal rate | That ROI reports will lift it to 65% |
+| 7 of the top 20 leads cite late outreach | Starting earlier; modelling a longer runway | The size of the runway uplift (+₹16.3L is modelled) |
+| 6 custom hackathons overloaded the events team | Limiting custom sponsor events | — |
+| ₹10.7L in kind, ~₹1.4L of real savings | Not counting in-kind as revenue | — |
+| Long-standing and admin-routed sponsors paid late | Payment-linked terms; renewal terms by payment history | The size of the payment-terms uplift (+₹2.9L is modelled) |
+| Broad PSU outreach converted only BHEL (₹1L) | Deprioritising broad PSU outreach this campaign | That the PSU channel cannot pay; large anchored deals need established relationships |
+| ~76% of sponsorship arrived before the fest | The base share paid before the fest | — |
+
+### A7. Risks per bet and review rules
+
+| Bet | Biggest risk | Review rule |
+|---|---|---|
+| 1 Payment terms | Sponsors refuse cash-linked terms | If 2 of the first 6 refuse, offer a 30% advance plus a bonus deliverable |
+| 2 Warm intros | Intros are low quality | Under 30% won of 5 decided intro deals → review the loss reasons before changing the source group |
+| 3 Renewals | Sponsors can't show ROI internally (Shaastra's stated reason for 48.5% retention) | Dues 7+ days late → renew with a 75% advance and hold deliverables; this does not block the renewal |
+| 4 New logos | New categories don't buy (untargeted cold won 0 of 23) | 0 won of 5 decided → review the reasons, then close the list |
+| 5 Runway | End-semester exams and team availability | Not staffed by 1 November → run the base plan only |
+
+All win rates use decided deals (won + lost + withdrawn) as the denominator.
+
+### A8. Sources
+
+- **Provided data:** `Sponsor_Dataset.xlsx` (CampusFest 2025, synthetic).
+- **Shaastra 2026 (author's CR team records):** sponsor and kind-deal list, retention sheet (₹166L → ₹199.7L plan), core applications for Spons & PR and CR.
+- **Chennai:** Wikipedia, *Automotive industry in Chennai* (about 30% of India's automobile industry); Down To Earth, *India on e-wheels* (Tamil Nadu about 40% of India's EV production); Inc42, *Top 30 Funded SaaS Startups in Chennai* (Zoho, Freshworks, Chargebee, Zenoti, Postman).
