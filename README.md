@@ -32,6 +32,7 @@ The app is the team's operating console for sponsorship. It has five parts:
     - [A6. Shaastra evidence: what it supports and what it does not](#a6-shaastra-evidence-what-it-supports-and-what-it-does-not)
     - [A7. Risks per bet and review rules](#a7-risks-per-bet-and-review-rules)
     - [A8. Sources](#a8-sources)
+    - [A9. Glossary and the reason behind every threshold](#a9-glossary-and-the-reason-behind-every-threshold)
 
 **Method in one line.** I used RISA's dataset to form the growth hypotheses, checked them against Shaastra 2026's sponsorship outcomes, and revised the assumptions and ranking from what I found. Where the evidence could not establish an uplift, I kept it as an assumption and designed a test.
 
@@ -410,3 +411,53 @@ All win rates use decided deals (won + lost + withdrawn) as the denominator.
 - **Provided data:** `Sponsor_Dataset.xlsx` (CampusFest 2025, synthetic).
 - **Shaastra 2026 (author's CR team records):** sponsor and kind-deal list, retention sheet (₹166L → ₹199.7L plan), core applications for Spons & PR and CR.
 - **Chennai:** Wikipedia, *Automotive industry in Chennai* (about 30% of India's automobile industry); Down To Earth, *India on e-wheels* (Tamil Nadu about 40% of India's EV production); Inc42, *Top 30 Funded SaaS Startups in Chennai* (Zoho, Freshworks, Chargebee, Zenoti, Postman).
+
+### A9. Glossary and the reason behind every threshold
+
+**Glossary**
+
+| Term | Meaning |
+|---|---|
+| CR, CR-week | CR = Corporate Relations, Shaastra's name for the sponsorship team. A CR-week is one week of one sponsorship-team member's time: about 3 sponsor meetings with prep and follow-up, or a week of setup work (A). CampusFest has 4 owners, so 12 weeks = 48 CR-weeks. |
+| Score | ₹L of expected pre-fest cash, minus budget, per CR-week spent. Used to rank the bets. |
+| Decided deal | An opportunity that ended won, lost or withdrawn. Open deals are excluded. |
+| Win % | Won ÷ decided deals. |
+| Meet · prop | Meeting rate (prospects who meet) · proposal rate (meetings that get a proposal). |
+| Cash 0.89 | 89% of signed value is cash; 11% was in kind in 2025 (D). |
+| Paid 83% | Share of cash value paid before the fest in the base case. |
+| Base / stretch | Base = the dataset's 12-week campaign window. Stretch = a 20-week runway starting in November, with the bets at full effect. |
+| Week 0 | Prep before pitching starts (terms, MoU clause, slabs). |
+| Split test | Alternate old and new payment terms across the first 12 proposals (6 each). |
+| Senior team | The core team above the sponsor owners, used for escalations. |
+| Rival-fest list | Sponsors of other Chennai fests, used as a targeted prospect list instead of cold outreach. |
+| ROI report | A post-fest report to each partner: footfall, registrations, impressions, leads. |
+| (D) / (S) / (A) | Provided dataset / Shaastra 2026 benchmark / assumption. |
+
+**Why the model's assumptions are set where they are**
+
+| Assumption | Value | Reason |
+|---|---|---|
+| Win-rate haircut | Data rates cut 10–30 points (to 70–80%) | Observed 100% on 9 of 9 (creators) and 7 of 7 (inbound). With so few deals, the 95% lower bound on the true rate is about 72% (9 of 9) and 65% (7 of 7) by the rule of three, so 70–80% is a defensible central value, not 100%. |
+| Meetings per CR-week | 3 | Student owners with classes; each meeting needs prep and follow-up (A). Check: even at 2 a week, capacity is 96 meetings against the 71 the base needs. |
+| Delivery cost | Under 30% of fee | A ₹1L deal should leave at least ₹70k for the fest. Proposed cutoff, to be set with the Finance team (A). |
+| Budgets | ₹35k / ₹10k / ₹8k | ₹35k: thank-you gifts for 12–25 intros at ₹1.5–3k each. ₹10k: designing and printing ROI reports for 24 partners. ₹8k: partner-page design and hosting (A). |
+| Payment-terms uplift | 72% → 83% paid pre-fest | Modelled effect of releasing deliverables as each tranche lands. Not observed anywhere; it is what the split test checks (A). |
+
+**Why each slide 3 threshold is set where it is** (all A; they are starting points, adjusted as data comes in)
+
+| Bet | Threshold | Reason |
+|---|---|---|
+| 1 Terms | Read after 6 proposals by week 4 | Half of the 12-proposal test, early enough to change terms before most deals are pitched. |
+| 1 Terms | Scale if more cash per proposal and sign rate within 10 points | The goal is cash. A sign-rate drop under 10 points on 6 vs 6 proposals is within noise, provided cash per proposal is higher. |
+| 1 Terms | Change if 2 of 6 refuse | One in three refusing means the terms are too strict; fall back to a 30% advance plus a bonus deliverable. |
+| 2 Intros | Scale at ≥3 intros a week and ≥60% meeting | 3 a week is above the stretch pace (25 intros over the runway). 60% meeting still beats every source except renewals. |
+| 2 Intros | Change at <1 intro a week | The base needs 12 intros in 12 weeks, so 1 a week is the floor. |
+| 2 Intros | Review at <30% won of 5 decided | Under half the 70% the model assumes. Five deals is a small sample, so the loss reasons decide the action. |
+| 3 Renewals | 18 of 24 met by week 3 | Three-quarters of past partners met in the first quarter of the campaign, before their budgets are committed elsewhere. |
+| 3 Renewals | Scale at ≥60% by week 6; change at <50% | 50% is the base plan (Shaastra retained 48.5%, S). Above 60%, pitch tier upgrades; below 50%, the senior team calls the top 10. |
+| 3 Renewals | Dues 7+ days late → 75% advance | 7 days is the app's escalation rule. Shaastra MoUs have accepted advances up to 75% (S). |
+| 4 New logos | Scale at ≥2 qualified a week | 2025 inbound brought about 1.4 brands a week (17 in 12 weeks, D); 2 a week is above that pace. |
+| 4 New logos | Change at <40% qualified | 2025 inbound met 76% of the time (D); under 40% means the page is attracting the wrong sponsors. |
+| 4 New logos | Review at 0 won of 5 decided | Even at the assumed 25% win rate, 5 losses in a row happens about 24% of the time (0.75⁵), so it triggers a review, not an automatic stop. |
+| 5 Runway | 10 proposals out by 15 Jan | An early mark for the stretch plan, which needs about 78 proposals in 20 weeks. |
+| 5 Runway | Not staffed by 1 Nov → base plan | Without people in November there is no runway, so the stretch plan does not apply. |
