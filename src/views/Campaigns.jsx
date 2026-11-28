@@ -62,7 +62,7 @@ export default function Campaigns({ data, refresh, notify }) {
             <tbody>{data.campaigns.map((c) => <CampaignRow key={c.campaign_id} c={c} master={data.campaign_master.find((m) => m.sponsor_campaign_id === c.campaign_id)} refresh={refresh} notify={notify} team={data.team} />)}</tbody>
           </table>
         </div>
-        <p className="fine">Signal rules (Slide 3): judge only with ≥{th.minOppsToJudge} opportunities; {th.minOppsToJudge}+ opportunities and 0 won → stop or change; win rate ≥{th.scaleWinRate * 100}% with ≥3 wins → scale; collection rate &lt;{th.minCollectionRate * 100}% → fix collections; spend per deal &gt;₹{th.maxCostPerDealInr.toLocaleString('en-IN')} → review spend.</p>
+        <p className="fine">Signal rules (Slide 3): judge only with ≥{th.minOppsToJudge} opportunities; {th.minOppsToJudge}+ opportunities and 0 won, or win rate &lt;{th.stopWinRate * 100}% on ≥{th.minDecidedToJudge} decided deals → stop or change; win rate ≥{th.scaleWinRate * 100}% with ≥3 wins → scale; collection rate &lt;{th.minCollectionRate * 100}% → fix collections; spend per deal &gt;₹{th.maxCostPerDealInr.toLocaleString('en-IN')} → review spend.</p>
       </Card>
     </div>
   );
