@@ -52,7 +52,7 @@ The app is the team's operating console for sponsorship. It has five parts:
 
 > Cash before fest = Σ over segments (prospects × meeting rate × proposal rate × win rate × avg deal × cash share × share paid before fest)
 
-**Evidence from Shaastra, IIT Madras (the author's experience)**
+**Evidence from Shaastra, IIT Madras (my experience)**
 - Shaastra raised about ₹1.7Cr in sponsorship; about ₹1.3Cr (76%) arrived before the fest. Late payers were admin-routed sponsors and long-standing partners.
 - Sponsors that renew every year get less follow-up and build up arrears. One paid about ₹20L of 3–4 years' dues in a single payment.
 - PSUs sign proposals early but pay late, because approvals pass through many layers.
@@ -106,7 +106,7 @@ Every KPI in the UI carries one of these labels. The copilot uses the same label
 
 **How the sources are layered.** The model and slides are built on the provided CampusFest data. Shaastra (IIT Madras) evidence backs each assumption the dataset can't answer. Every number carries a tag:
 - **D**: provided CampusFest 2025 dataset (source data)
-- **S**: Shaastra 2026 benchmark, from the author's CR team records (sponsor list, retention sheet, core applications)
+- **S**: Shaastra 2026 benchmark, from my CR team records (sponsor list, retention sheet, core applications)
 - **A**: assumption
 
 Shaastra's **ratios and lessons** are used, never its rupee amounts. CampusFest's average deal is about ₹93k; Shaastra's is ₹4–5L.
@@ -119,7 +119,7 @@ Shaastra's **ratios and lessons** are used, never its rupee amounts. CampusFest'
 - About 30% of India's automobile industry, and Tamil Nadu makes about 40% of India's EVs (sources: Wikipedia, *Automotive industry in Chennai*; Down To Earth).
 - India's SaaS hub: Zoho, Freshworks and Postman (source: Inc42).
 - So mobility and tech budgets sit next door.
-- **The author:** Co-Curricular Affairs Secretary at IIT Madras, the top decision-maker for Shaastra; signed a ₹2Cr deal for IITM, part of which goes to a fest.
+- **Me:** I'm the Co-Curricular Affairs Secretary at IIT Madras, the top decision-maker for Shaastra. I signed a ₹2Cr deal for IITM, part of which goes to a fest.
 
 **Business equation:**
 
@@ -278,7 +278,7 @@ Supabase Postgres (RLS on, no browser access; service-role key used only server-
 - **App:** React 18, Vite 5, Recharts. Backend: Vercel serverless functions (Node 20+). Database: Supabase (free plan).
 - **AI:** Google Gemini API (AI Studio free tier), REST function calling.
 - **Data prep:** Python / pandas.
-- **Built with help from Claude** (Anthropic) as a coding and analysis assistant. All analysis decisions, the Shaastra inputs and the strategy were reviewed by the author.
+- **Built with help from Claude** (Anthropic) as a coding and analysis assistant. I reviewed all the analysis decisions, the Shaastra inputs and the strategy.
 - Nothing was reused from templates. Recharts is used as a library.
 
 ## 8. Testing done
@@ -411,7 +411,7 @@ All win rates use decided deals (won + lost + withdrawn) as the denominator.
 ### A8. Sources
 
 - **Provided data:** `Sponsor_Dataset.xlsx` (CampusFest 2025, synthetic).
-- **Shaastra 2026 (author's CR team records):** sponsor and kind-deal list, retention sheet (₹166L → ₹199.7L plan), core applications for Spons & PR and CR.
+- **Shaastra 2026 (my CR team records):** sponsor and kind-deal list, retention sheet (₹166L → ₹199.7L plan), core applications for Spons & PR and CR.
 - **Chennai:** Wikipedia, *Automotive industry in Chennai* (about 30% of India's automobile industry); Down To Earth, *India on e-wheels* (Tamil Nadu about 40% of India's EV production); Inc42, *Top 30 Funded SaaS Startups in Chennai* (Zoho, Freshworks, Chargebee, Zenoti, Postman).
 
 ### A9. Glossary and the reason behind every threshold
