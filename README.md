@@ -5,6 +5,8 @@ Built by Hemant Rajhans (IIT Madras) for the RISA Labs Growth APM assignment.
 
 **Live product:** https://risa-growth-center-tan.vercel.app
 
+**Code:** https://github.com/Hemant-25-rajhans/Risa_Growth_Center
+
 The app is the team's operating console for sponsorship. It has five parts:
 - **Measure:** funnel, KPIs vs targets, cash vs signed value.
 - **Diagnose:** campaign signals, bottlenecks, collections aging.
